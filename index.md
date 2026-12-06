@@ -42,7 +42,7 @@ When you sign in, your training data is saved to your account so it syncs across
 ## 5. Service providers (processors) and transfers
 
 - **Lovable and its backend provider (Supabase)** host the app, the database and the sign-in service.
-- **Google** provides optional "Sign in with Google" and serves the app's fonts from Google Fonts. Loading the fonts sends your IP address to Google when the app opens.
+- **Google** provides the optional "Sign in with Google". If you use it, Google processes your sign-in under its own privacy policy. The app's fonts are served from the app itself, so no request goes to Google when you just open the app.
 
 Some providers are located outside the EEA/UK. Where that happens, transfers rely on adequacy decisions or standard contractual clauses. **[Hosting region – to be confirmed]**
 
