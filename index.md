@@ -8,8 +8,8 @@ This policy explains what personal data the Race Ready Swim web app ("LaneCoach"
 
 ## 1. Who is responsible
 
-The controller of your personal data is **[CONTROLLER NAME – to be completed]**.
-Privacy contact: **[PRIVACY EMAIL – to be completed]**
+The controller of your personal data is **Jorge Rodriguez**.
+Privacy contact: **georptch@gmail.com**
 
 ## 2. What we collect and why
 
