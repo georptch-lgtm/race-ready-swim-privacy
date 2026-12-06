@@ -25,7 +25,7 @@ We do **not** use advertising, analytics or tracking tools, and we do not sell y
 
 **Health-related information.** Effort ratings, notes and training load can say something about your physical condition. We treat them as sensitive. Do not put medical details in notes. By entering this information you ask us to store it for your own use, and you can remove it at any time. The app gives general training guidance only; it is **not medical advice**. Consult a coach or doctor before changing your training.
 
-**Children.** The app is intended for people aged 16 or over. If you are younger, a parent or guardian must agree to your use of it and manage the account. Contact us if you believe a child's data was provided without consent and we will delete it.
+**Children.** The app is intended for people aged 16 or over, and the sign-up screen says so. If you are younger, a parent or guardian must agree to your use of it and manage the account. Contact us if you believe a child's data was provided without consent and we will delete it.
 
 ## 3. Data stored on your device
 
@@ -60,7 +60,9 @@ In the app (**Context → Account → Your data**) you can:
 - **Download my data**: a JSON copy of your training data.
 - **Delete my cloud data**: erases your saved copy from our servers and signs you out. Data on your device stays; signing in again uploads it again unless you reset the device first.
 
-To delete your account entirely (including your sign-in record and membership), or to use any other right, email the privacy contact above. We reply within one month. You also have the right to complain to your data protection authority.
+- **Delete my account**: permanently erases your account, saved training data, squad memberships and sign-in record. If you captain a squad with other members, hand over the captain role or disband it first. Squad workouts or meets you published stay with the squad but are no longer linked to you.
+
+For any other right, or if you cannot use the app, email the privacy contact above. We reply within one month. You also have the right to complain to your data protection authority.
 
 ## 8. Security
 
