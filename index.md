@@ -44,7 +44,7 @@ When you sign in, your training data is saved to your account so it syncs across
 - **Lovable and its backend provider (Supabase)** host the app, the database and the sign-in service.
 - **Google** provides the optional "Sign in with Google". If you use it, Google processes your sign-in under its own privacy policy. The app's fonts are served from the app itself, so no request goes to Google when you just open the app.
 
-Some providers are located outside the EEA/UK. Where that happens, transfers rely on adequacy decisions or standard contractual clauses. **[Hosting region – to be confirmed]**
+The app and its data are hosted by Lovable and Supabase. Some providers may process data outside the EEA/UK. Where that happens, transfers rely on adequacy decisions or standard contractual clauses.
 
 ## 6. How long we keep data
 
